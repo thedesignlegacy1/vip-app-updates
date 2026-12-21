@@ -1,10 +1,10 @@
 {
-  "versionCode": 152,
-  "versionName": "4.0.1 (152)",
-  "apkUrl": "https://raw.githubusercontent.com/thedesignlegacy1/vip-app-updates/main/VIP-Test-152.apk",
+  "versionCode": 153,
+  "versionName": "4.0.1 (153)",
+  "apkUrl": "https://raw.githubusercontent.com/thedesignlegacy1/vip-app-updates/main/VIP-Test-153.apk",
   "notes": {
-    "hi": "डार्क / लाइट मोड, ऊपर सूरज-चाँद बटन, और नया PDF रीडर: पूरा पन्ना, स्वाइप से पन्ना पलटें, फ़ोन घुमाने पर पूरी चौड़ाई।",
-    "en": "Dark / light mode, sun-moon button at the top, and a new PDF reader: full page, swipe to turn pages, full width in landscape.",
-    "gu": "ડાર્ક / લાઇટ મોડ, ઉપર સૂરજ-ચંદ્ર બટન, અને નવું PDF રીડર: આખું પાનું, સ્વાઇપથી પાનું ફેરવો, ફોન ફેરવતાં આખી પહોળાઈ."
+    "hi": "डार्क मोड में पुस्तक के पन्नों पर लोगो और चित्र अब अपने असली रंग में दिखेंगे।",
+    "en": "In dark mode, logos and pictures on book pages now keep their original colours.",
+    "gu": "ડાર્ક મોડમાં પુસ્તકના પાના પર લોગો અને ચિત્રો હવે તેમના મૂળ રંગમાં દેખાશે."
   }
 }
