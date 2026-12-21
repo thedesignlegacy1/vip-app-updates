@@ -1,10 +1,10 @@
 {
-  "versionCode": 156,
-  "versionName": "4.0.1 (156)",
-  "apkUrl": "https://raw.githubusercontent.com/thedesignlegacy1/vip-app-updates/main/VIP-Test-156.apk",
+  "versionCode": 157,
+  "versionName": "4.0.1 (157)",
+  "apkUrl": "https://raw.githubusercontent.com/thedesignlegacy1/vip-app-updates/main/VIP-Test-157.apk",
   "notes": {
-    "hi": "नया पन्ना पलटने वाला रीडर, और \"VIP रजिस्टर अकाउंट\" फ़ॉर्म आसान किया गया। वेबसाइट वाला ईमेल-पासवर्ड ऐप में चलता है।",
-    "en": "New page-turn reader, and a simpler \"VIP Register Account\" form. Your website email and password work in the app.",
-    "gu": "નવું પાનું ફેરવતું રીડર, અને \"VIP રજિસ્ટર એકાઉન્ટ\" ફોર્મ સરળ કર્યું. વેબસાઇટનો ઈમેલ-પાસવર્ડ એપમાં ચાલે છે."
+    "hi": "शुक्ल यजुर्वेद संहिता: अब हर अध्याय का YouTube वीडियो ऐप के अंदर ही चलेगा। साथ में नया पन्ना पलटने वाला रीडर और वेबसाइट वाला साइन इन।",
+    "en": "Shukla Yajurveda Samhita: each adhyay's YouTube video now plays inside the app. Also includes the new page-turn reader and website sign-in.",
+    "gu": "શુક્લ યજુર્વેદ સંહિતા: હવે દરેક અધ્યાયનો YouTube વીડિયો એપની અંદર જ ચાલશે. સાથે નવું પાનું ફેરવતું રીડર અને વેબસાઇટ સાઇન ઇન."
   }
 }
