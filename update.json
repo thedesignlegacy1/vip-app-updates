@@ -1,10 +1,10 @@
 {
-  "versionCode": 155,
-  "versionName": "4.0.1 (155)",
-  "apkUrl": "https://raw.githubusercontent.com/thedesignlegacy1/vip-app-updates/main/VIP-Test-155.apk",
+  "versionCode": 156,
+  "versionName": "4.0.1 (156)",
+  "apkUrl": "https://raw.githubusercontent.com/thedesignlegacy1/vip-app-updates/main/VIP-Test-156.apk",
   "notes": {
-    "hi": "किताब पढ़ते समय अब पन्ना असली किताब की तरह कोने से मुड़कर पलटता है। (वेबसाइट वाला साइन इन भी इसमें है।)",
-    "en": "Pages now turn like a real book: the page bends from the corner as you swipe. (Website sign-in is included too.)",
-    "gu": "પુસ્તક વાંચતી વખતે હવે પાનું સાચા પુસ્તકની જેમ ખૂણેથી વળીને ફરે છે. (વેબસાઇટ સાઇન ઇન પણ સામેલ છે.)"
+    "hi": "नया पन्ना पलटने वाला रीडर, और \"VIP रजिस्टर अकाउंट\" फ़ॉर्म आसान किया गया। वेबसाइट वाला ईमेल-पासवर्ड ऐप में चलता है।",
+    "en": "New page-turn reader, and a simpler \"VIP Register Account\" form. Your website email and password work in the app.",
+    "gu": "નવું પાનું ફેરવતું રીડર, અને \"VIP રજિસ્ટર એકાઉન્ટ\" ફોર્મ સરળ કર્યું. વેબસાઇટનો ઈમેલ-પાસવર્ડ એપમાં ચાલે છે."
   }
 }
