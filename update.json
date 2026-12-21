@@ -1,10 +1,10 @@
 {
-  "versionCode": 154,
-  "versionName": "4.0.1 (154)",
-  "apkUrl": "https://raw.githubusercontent.com/thedesignlegacy1/vip-app-updates/main/VIP-Test-154.apk",
+  "versionCode": 155,
+  "versionName": "4.0.1 (155)",
+  "apkUrl": "https://raw.githubusercontent.com/thedesignlegacy1/vip-app-updates/main/VIP-Test-155.apk",
   "notes": {
-    "hi": "अब ऐप में वही ईमेल और पासवर्ड चलेगा जो vipraputrapath.com पर है। साइन इन करते ही वेबसाइट वाला प्लान ऐप में भी चालू होगा।",
-    "en": "The app now uses the same email and password as vipraputrapath.com. After sign-in, your website plan works in the app too.",
-    "gu": "હવે એપમાં એ જ ઈમેલ અને પાસવર્ડ ચાલશે જે vipraputrapath.com પર છે. સાઇન ઇન કરતાં જ વેબસાઇટનો પ્લાન એપમાં પણ ચાલુ થશે."
+    "hi": "किताब पढ़ते समय अब पन्ना असली किताब की तरह कोने से मुड़कर पलटता है। (वेबसाइट वाला साइन इन भी इसमें है।)",
+    "en": "Pages now turn like a real book: the page bends from the corner as you swipe. (Website sign-in is included too.)",
+    "gu": "પુસ્તક વાંચતી વખતે હવે પાનું સાચા પુસ્તકની જેમ ખૂણેથી વળીને ફરે છે. (વેબસાઇટ સાઇન ઇન પણ સામેલ છે.)"
   }
 }
