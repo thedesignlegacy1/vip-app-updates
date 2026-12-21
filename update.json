@@ -1,10 +1,10 @@
 {
-  "versionCode": 153,
-  "versionName": "4.0.1 (153)",
-  "apkUrl": "https://raw.githubusercontent.com/thedesignlegacy1/vip-app-updates/main/VIP-Test-153.apk",
+  "versionCode": 154,
+  "versionName": "4.0.1 (154)",
+  "apkUrl": "https://raw.githubusercontent.com/thedesignlegacy1/vip-app-updates/main/VIP-Test-154.apk",
   "notes": {
-    "hi": "डार्क मोड में पुस्तक के पन्नों पर लोगो और चित्र अब अपने असली रंग में दिखेंगे।",
-    "en": "In dark mode, logos and pictures on book pages now keep their original colours.",
-    "gu": "ડાર્ક મોડમાં પુસ્તકના પાના પર લોગો અને ચિત્રો હવે તેમના મૂળ રંગમાં દેખાશે."
+    "hi": "अब ऐप में वही ईमेल और पासवर्ड चलेगा जो vipraputrapath.com पर है। साइन इन करते ही वेबसाइट वाला प्लान ऐप में भी चालू होगा।",
+    "en": "The app now uses the same email and password as vipraputrapath.com. After sign-in, your website plan works in the app too.",
+    "gu": "હવે એપમાં એ જ ઈમેલ અને પાસવર્ડ ચાલશે જે vipraputrapath.com પર છે. સાઇન ઇન કરતાં જ વેબસાઇટનો પ્લાન એપમાં પણ ચાલુ થશે."
   }
 }
