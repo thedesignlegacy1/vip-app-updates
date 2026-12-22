@@ -1,10 +1,10 @@
 {
-  "versionCode": 158,
-  "versionName": "4.0.1 (158)",
-  "apkUrl": "https://raw.githubusercontent.com/thedesignlegacy1/vip-app-updates/main/VIP-Test-158.apk",
+  "versionCode": 159,
+  "versionName": "4.0.1 (159)",
+  "apkUrl": "https://raw.githubusercontent.com/thedesignlegacy1/vip-app-updates/main/VIP-Test-159.apk",
   "notes": {
-    "hi": "पन्ना पलटने पर असली किताब जैसी आवाज़ (ऊपर बटन से बंद/चालू), प्लान खरीदने में अब सिर्फ़ नया डिज़ाइन, और पासवर्ड में आँख वाला बटन ताकि पासवर्ड देख सकें।",
-    "en": "A real paper sound when you turn a page (switch it off or on with the button at the top), plans now use only the new design, and an eye button to see your password.",
-    "gu": "પાનું ફેરવતાં સાચા પુસ્તક જેવો અવાજ (ઉપરના બટનથી બંધ/ચાલુ), પ્લાન ખરીદવામાં હવે ફક્ત નવી ડિઝાઇન, અને પાસવર્ડ જોવા માટે આંખવાળું બટન."
+    "hi": "नया सामग्री प्रो (नीचे चौथा बटन): हर पूजा की सामग्री सूची की PDF फ़ोन पर ही बनाएँ और यजमान को WhatsApp करें। वेबसाइट वाला सामग्री प्लान यहाँ अपने-आप चालू होगा। परिचय अब विशेष में सबसे नीचे है।",
+    "en": "New Samagri Pro (fourth button at the bottom): make the samagri list PDF of any pooja on your phone and send it to the yajman on WhatsApp. Your website Samagri plan turns on here by itself. About is now at the bottom of More.",
+    "gu": "નવું સામગ્રી પ્રો (નીચે ચોથું બટન): દરેક પૂજાની સામગ્રી યાદીની PDF ફોન પર જ બનાવો અને યજમાનને WhatsApp કરો. વેબસાઇટવાળો સામગ્રી પ્લાન અહીં આપોઆપ ચાલુ થશે. પરિચય હવે વિશેષમાં સૌથી નીચે છે."
   }
 }
