@@ -1,10 +1,10 @@
 {
-  "versionCode": 165,
-  "versionName": "4.0.1 (165)",
-  "apkUrl": "https://raw.githubusercontent.com/thedesignlegacy1/vip-app-updates/main/VIP-Test-165.apk",
+  "versionCode": 166,
+  "versionName": "4.0.1 (166)",
+  "apkUrl": "https://raw.githubusercontent.com/thedesignlegacy1/vip-app-updates/main/VIP-Test-166.apk",
   "notes": {
-    "hi": "बिना इंटरनेट ऐप अब केवल प्लान वालों के लिए चलेगी। ऐप खुली रहने पर फ़ोन की स्क्रीन अपने आप बंद नहीं होगी। होम पर भाषा का बटन छोटा हुआ और उसके पास आपका चालू प्लान दिखेगा।",
-    "en": "Without internet, the app now works only with a plan. The phone's screen stays on while the app is open. On the home screen the language button is shorter, with your active plan beside it.",
-    "gu": "ઇન્ટરનેટ વગર ઍપ હવે ફક્ત પ્લાનવાળા માટે ચાલશે. ઍપ ખુલ્લી હોય ત્યારે ફોનની સ્ક્રીન આપોઆપ બંધ નહીં થાય. હોમ પર ભાષાનું બટન નાનું થયું અને તેની પાસે તમારો ચાલુ પ્લાન દેખાશે."
+    "hi": "✅ Same profile photo in app and website\n✅ Change or remove photo in My Account\n✅ My Account shows plan end or renewal date\n✅ Mandalarchanam in Buy Book, ₹250 with courier\n✅ Shorter bank details, tap a line to copy\n✅ Works offline for plan holders only\n✅ Screen stays on while the app is open\n✅ Short language button and plan on home\n✅ Clear update list with green ticks",
+    "en": "✅ Same profile photo in app and website\n✅ Change or remove photo in My Account\n✅ My Account shows plan end or renewal date\n✅ Mandalarchanam in Buy Book, ₹250 with courier\n✅ Shorter bank details, tap a line to copy\n✅ Works offline for plan holders only\n✅ Screen stays on while the app is open\n✅ Short language button and plan on home\n✅ Clear update list with green ticks",
+    "gu": "✅ Same profile photo in app and website\n✅ Change or remove photo in My Account\n✅ My Account shows plan end or renewal date\n✅ Mandalarchanam in Buy Book, ₹250 with courier\n✅ Shorter bank details, tap a line to copy\n✅ Works offline for plan holders only\n✅ Screen stays on while the app is open\n✅ Short language button and plan on home\n✅ Clear update list with green ticks"
   }
 }
