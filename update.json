@@ -1,10 +1,10 @@
 {
-  "versionCode": 164,
-  "versionName": "4.0.1 (164)",
-  "apkUrl": "https://raw.githubusercontent.com/thedesignlegacy1/vip-app-updates/main/VIP-Test-164.apk",
+  "versionCode": 165,
+  "versionName": "4.0.1 (165)",
+  "apkUrl": "https://raw.githubusercontent.com/thedesignlegacy1/vip-app-updates/main/VIP-Test-165.apk",
   "notes": {
-    "hi": "ऑटो स्क्रॉल बटन अब किताब में ऊपर, खोज के पास है और गति का कंट्रोल छोटा है। तेज़ी से पन्ने पलटने पर हर स्वाइप गिना जाता है। पन्ना केवल स्वाइप से पलटता है, छूने से नहीं। डार्क/लाइट मोड हटाया गया। किताब पढ़ते समय ऐप ज़्यादा स्थिर।",
-    "en": "The auto-scroll button is now at the top of the book, beside search, with a small speed control. Every quick swipe turns its page. Pages turn only by swiping, not by touching. Dark/light mode removed. The book reader is more stable.",
-    "gu": "ઓટો સ્ક્રોલ બટન હવે પુસ્તકમાં ઉપર, શોધની પાસે છે અને ગતિનું કંટ્રોલ નાનું છે. ઝડપથી પાનાં ફેરવતાં દરેક સ્વાઇપ ગણાય છે. પાનું ફક્ત સ્વાઇપથી ફરે છે, અડવાથી નહીં. ડાર્ક/લાઇટ મોડ દૂર કર્યો. પુસ્તક વાંચતી વખતે ઍપ વધુ સ્થિર."
+    "hi": "बिना इंटरनेट ऐप अब केवल प्लान वालों के लिए चलेगी। ऐप खुली रहने पर फ़ोन की स्क्रीन अपने आप बंद नहीं होगी। होम पर भाषा का बटन छोटा हुआ और उसके पास आपका चालू प्लान दिखेगा।",
+    "en": "Without internet, the app now works only with a plan. The phone's screen stays on while the app is open. On the home screen the language button is shorter, with your active plan beside it.",
+    "gu": "ઇન્ટરનેટ વગર ઍપ હવે ફક્ત પ્લાનવાળા માટે ચાલશે. ઍપ ખુલ્લી હોય ત્યારે ફોનની સ્ક્રીન આપોઆપ બંધ નહીં થાય. હોમ પર ભાષાનું બટન નાનું થયું અને તેની પાસે તમારો ચાલુ પ્લાન દેખાશે."
   }
 }
