@@ -1,10 +1,10 @@
 {
-  "versionCode": 163,
-  "versionName": "4.0.1 (163)",
-  "apkUrl": "https://raw.githubusercontent.com/thedesignlegacy1/vip-app-updates/main/VIP-Test-163.apk",
+  "versionCode": 164,
+  "versionName": "4.0.1 (164)",
+  "apkUrl": "https://raw.githubusercontent.com/thedesignlegacy1/vip-app-updates/main/VIP-Test-164.apk",
   "notes": {
-    "hi": "नया ऑटो स्क्रॉल: किताब पढ़ते समय फ़ोन घुमाएँ, पन्ना अपने-आप नीचे चलेगा। गति 1 से 10 तक खुद चुनें (प्लान वालों के लिए)। किताब का पूरा नाम \"स्थापितदेवता होम\"। पन्ना पलटने की आवाज़ और म्यूट बटन हटाए गए।",
-    "en": "New auto-scroll: rotate the phone while reading and the page moves down by itself. Choose a speed from 1 to 10 (for plan holders). Full book name \"Sthapit Devta Hom\". Page-turn sound and mute button removed.",
-    "gu": "નવું ઓટો સ્ક્રોલ: પુસ્તક વાંચતી વખતે ફોન ફેરવો, પાનું આપમેળે નીચે ચાલશે. ગતિ 1 થી 10 સુધી જાતે પસંદ કરો (પ્લાનવાળા માટે). પુસ્તકનું પૂરું નામ \"સ્થાપિતદેવતા હોમ\". પાનું ફેરવવાનો અવાજ અને મ્યૂટ બટન દૂર કર્યાં."
+    "hi": "ऑटो स्क्रॉल बटन अब किताब में ऊपर, खोज के पास है और गति का कंट्रोल छोटा है। तेज़ी से पन्ने पलटने पर हर स्वाइप गिना जाता है। पन्ना केवल स्वाइप से पलटता है, छूने से नहीं। डार्क/लाइट मोड हटाया गया। किताब पढ़ते समय ऐप ज़्यादा स्थिर।",
+    "en": "The auto-scroll button is now at the top of the book, beside search, with a small speed control. Every quick swipe turns its page. Pages turn only by swiping, not by touching. Dark/light mode removed. The book reader is more stable.",
+    "gu": "ઓટો સ્ક્રોલ બટન હવે પુસ્તકમાં ઉપર, શોધની પાસે છે અને ગતિનું કંટ્રોલ નાનું છે. ઝડપથી પાનાં ફેરવતાં દરેક સ્વાઇપ ગણાય છે. પાનું ફક્ત સ્વાઇપથી ફરે છે, અડવાથી નહીં. ડાર્ક/લાઇટ મોડ દૂર કર્યો. પુસ્તક વાંચતી વખતે ઍપ વધુ સ્થિર."
   }
 }
