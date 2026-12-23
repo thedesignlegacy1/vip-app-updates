@@ -1,10 +1,10 @@
 {
-  "versionCode": 167,
-  "versionName": "4.0.1 (167)",
-  "apkUrl": "https://raw.githubusercontent.com/thedesignlegacy1/vip-app-updates/main/VIP-Test-167.apk",
+  "versionCode": 168,
+  "versionName": "4.0.1 (168)",
+  "apkUrl": "https://raw.githubusercontent.com/thedesignlegacy1/vip-app-updates/main/VIP-Test-168.apk",
   "notes": {
-    "hi": "✅ Sankalp Panchang added on home\n✅ Full sankalp for any date till 2027\n✅ Changes to the new day at midnight\n✅ Silent panchang notice at midnight\n✅ Download any date’s page as PDF\n✅ Share PDF with app download button\n✅ PDF download and share need a plan\n✅ Same profile photo in app and website\n✅ Mandalarchanam in Buy Book, ₹250\n✅ My Account shows plan end date",
-    "en": "✅ Sankalp Panchang added on home\n✅ Full sankalp for any date till 2027\n✅ Changes to the new day at midnight\n✅ Silent panchang notice at midnight\n✅ Download any date’s page as PDF\n✅ Share PDF with app download button\n✅ PDF download and share need a plan\n✅ Same profile photo in app and website\n✅ Mandalarchanam in Buy Book, ₹250\n✅ My Account shows plan end date",
-    "gu": "✅ Sankalp Panchang added on home\n✅ Full sankalp for any date till 2027\n✅ Changes to the new day at midnight\n✅ Silent panchang notice at midnight\n✅ Download any date’s page as PDF\n✅ Share PDF with app download button\n✅ PDF download and share need a plan\n✅ Same profile photo in app and website\n✅ Mandalarchanam in Buy Book, ₹250\n✅ My Account shows plan end date"
+    "hi": "✅ Sankalp Panchang moved up on home\n✅ Now placed just above Main Books\n✅ Panchang PDF sharing is free for all\n✅ PDF download stays with a plan\n✅ Panchang card on home loads faster",
+    "en": "✅ Sankalp Panchang moved up on home\n✅ Now placed just above Main Books\n✅ Panchang PDF sharing is free for all\n✅ PDF download stays with a plan\n✅ Panchang card on home loads faster",
+    "gu": "✅ Sankalp Panchang moved up on home\n✅ Now placed just above Main Books\n✅ Panchang PDF sharing is free for all\n✅ PDF download stays with a plan\n✅ Panchang card on home loads faster"
   }
 }
