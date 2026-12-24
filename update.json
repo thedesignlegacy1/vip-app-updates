@@ -1,10 +1,10 @@
 {
-  "versionCode": 170,
-  "versionName": "4.0.1 (170)",
-  "apkUrl": "https://raw.githubusercontent.com/thedesignlegacy1/vip-app-updates/main/VIP-Test-170.apk",
+  "versionCode": 171,
+  "versionName": "4.0.1 (171)",
+  "apkUrl": "https://raw.githubusercontent.com/thedesignlegacy1/vip-app-updates/main/VIP-Test-171.apk",
   "notes": {
-    "hi": "✅ Vedacharya Shree Jignesh Joshi (Dakorkar)\n✅ New name and email design on his card\n✅ Same name on the shared Panchang PDF\n✅ Panchang colours softer on the eyes\n✅ Panchang text bolder and clearer",
-    "en": "✅ Vedacharya Shree Jignesh Joshi (Dakorkar)\n✅ New name and email design on his card\n✅ Same name on the shared Panchang PDF\n✅ Panchang colours softer on the eyes\n✅ Panchang text bolder and clearer",
-    "gu": "✅ Vedacharya Shree Jignesh Joshi (Dakorkar)\n✅ New name and email design on his card\n✅ Same name on the shared Panchang PDF\n✅ Panchang colours softer on the eyes\n✅ Panchang text bolder and clearer"
+    "hi": "✅ New book order form, same as website\n✅ Pick books and copies in one form\n✅ Full order opens ready in WhatsApp\n✅ Combo price is applied by itself\n✅ State fills in from your pincode",
+    "en": "✅ New book order form, same as website\n✅ Pick books and copies in one form\n✅ Full order opens ready in WhatsApp\n✅ Combo price is applied by itself\n✅ State fills in from your pincode",
+    "gu": "✅ New book order form, same as website\n✅ Pick books and copies in one form\n✅ Full order opens ready in WhatsApp\n✅ Combo price is applied by itself\n✅ State fills in from your pincode"
   }
 }
