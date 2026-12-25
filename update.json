@@ -1,0 +1,10 @@
+{
+  "versionCode": 177,
+  "versionName": "4.0.1 (177)",
+  "apkUrl": "https://raw.githubusercontent.com/thedesignlegacy1/vip-app-updates/main/VIP-Test-177.apk",
+  "notes": {
+    "hi": "✅ New Purchase History page, like a timeline\n✅ Website plans of the same ID now show\n✅ Plans activated by admin now show\n✅ Old, ended plans stay in the list",
+    "en": "✅ New Purchase History page, like a timeline\n✅ Website plans of the same ID now show\n✅ Plans activated by admin now show\n✅ Old, ended plans stay in the list",
+    "gu": "✅ New Purchase History page, like a timeline\n✅ Website plans of the same ID now show\n✅ Plans activated by admin now show\n✅ Old, ended plans stay in the list"
+  }
+}
