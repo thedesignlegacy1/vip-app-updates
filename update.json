@@ -1,10 +1,10 @@
 {
-  "versionCode": 177,
-  "versionName": "4.0.1 (177)",
-  "apkUrl": "https://raw.githubusercontent.com/thedesignlegacy1/vip-app-updates/main/VIP-Test-177.apk",
+  "versionCode": 178,
+  "versionName": "4.0.1 (178)",
+  "apkUrl": "https://raw.githubusercontent.com/thedesignlegacy1/vip-app-updates/main/VIP-Test-178.apk",
   "notes": {
-    "hi": "✅ New Purchase History page, like a timeline\n✅ Website plans of the same ID now show\n✅ Plans activated by admin now show\n✅ Old, ended plans stay in the list",
-    "en": "✅ New Purchase History page, like a timeline\n✅ Website plans of the same ID now show\n✅ Plans activated by admin now show\n✅ Old, ended plans stay in the list",
-    "gu": "✅ New Purchase History page, like a timeline\n✅ Website plans of the same ID now show\n✅ Plans activated by admin now show\n✅ Old, ended plans stay in the list"
+    "hi": "✅ Dark and light theme is back; book and PDF pages always stay white\n✅ Simpler Home: search and heart buttons removed, small plan medal icon\n✅ New Sankalp Panchang title design\n✅ Panchang: new text size slider; Download and Share buttons removed\n✅ App no longer closes by itself on phones without a Google account\n✅ PDF search now tells you when nothing is found\n✅ Last page number in books is fully visible\n✅ Better layout with large text, spelling corrections",
+    "en": "✅ Dark and light theme is back; book and PDF pages always stay white\n✅ Simpler Home: search and heart buttons removed, small plan medal icon\n✅ New Sankalp Panchang title design\n✅ Panchang: new text size slider; Download and Share buttons removed\n✅ App no longer closes by itself on phones without a Google account\n✅ PDF search now tells you when nothing is found\n✅ Last page number in books is fully visible\n✅ Better layout with large text, spelling corrections",
+    "gu": "✅ Dark and light theme is back; book and PDF pages always stay white\n✅ Simpler Home: search and heart buttons removed, small plan medal icon\n✅ New Sankalp Panchang title design\n✅ Panchang: new text size slider; Download and Share buttons removed\n✅ App no longer closes by itself on phones without a Google account\n✅ PDF search now tells you when nothing is found\n✅ Last page number in books is fully visible\n✅ Better layout with large text, spelling corrections"
   }
 }
