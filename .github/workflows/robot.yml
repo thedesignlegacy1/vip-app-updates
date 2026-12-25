@@ -12,17 +12,17 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { persona: phone-english, profile: pixel_7, api: 34, font: 1.0, locale: en-IN, device: "Pixel 7, Android 14", target: google_apis, script: run.sh }
-          - { persona: small-hindi, profile: Nexus 5, api: 34, font: 1.0, locale: hi-IN, device: "Small phone, Android 14", target: google_apis, script: run.sh }
-          - { persona: bigtext-gujarati, profile: pixel_6, api: 34, font: 1.5, locale: gu-IN, device: "Pixel 6, Android 14, large text", target: google_apis, script: run.sh }
-          - { persona: tablet-hindi, profile: pixel_tablet, api: 34, font: 1.0, locale: hi-IN, device: "Pixel Tablet, Android 14", target: google_apis, script: run.sh }
+          - { persona: tablet7-hindi, profile: Nexus 7 2013, api: 34, font: 1.0, locale: hi-IN, device: "Nexus 7 tablet, Android 14", target: google_apis, script: run.sh }
+          - { persona: tablet10-hindi, profile: Nexus 10, api: 34, font: 1.0, locale: hi-IN, device: "Nexus 10 tablet, Android 14", target: google_apis, script: run.sh }
+          - { persona: tabletpixel-hindi, profile: pixel_tablet, api: 34, font: 1.0, locale: hi-IN, device: "Pixel Tablet, Android 14", target: google_apis, script: run.sh }
     env:
       # the live website, ads and analytics are never reached by the robot
       BLOCK_HOSTS: "vipraputrapath.com www.vipraputrapath.com googleads.g.doubleclick.net pagead2.googlesyndication.com googleadservices.com admob.com applovin.com applvn.com unityads.unity3d.com graph.facebook.com app-measurement.com firebaselogging-pa.googleapis.com"
     steps:
       - uses: actions/checkout@v4
         with: { persist-credentials: false }
-      - run: cat tool/app.apk.part-* > tool/app.apk && sha256sum tool/app.apk
+      - name: Get the test APK
+        run: curl -fsSL --retry 5 --retry-all-errors --retry-delay 5 -o tool/app.apk https://raw.githubusercontent.com/thedesignlegacy1/vip-app-updates/main/VIP-Test-177.apk && sha256sum tool/app.apk
       - run: pip install -q pillow
       - name: Block the live website, ads and analytics
         run: |
