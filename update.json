@@ -1,10 +1,10 @@
 {
-  "versionCode": 173,
-  "versionName": "4.0.1 (173)",
-  "apkUrl": "https://raw.githubusercontent.com/thedesignlegacy1/vip-app-updates/main/VIP-Test-173.apk",
+  "versionCode": 174,
+  "versionName": "4.0.1 (174)",
+  "apkUrl": "https://raw.githubusercontent.com/thedesignlegacy1/vip-app-updates/main/VIP-Test-174.apk",
   "notes": {
-    "hi": "✅ PDF share now sends the Google Play link\n✅ New picture card with the PDF name\n✅ Card comes in Hindi, English or Gujarati\n✅ Works in WhatsApp and other apps",
-    "en": "✅ PDF share now sends the Google Play link\n✅ New picture card with the PDF name\n✅ Card comes in Hindi, English or Gujarati\n✅ Works in WhatsApp and other apps",
-    "gu": "✅ PDF share now sends the Google Play link\n✅ New picture card with the PDF name\n✅ Card comes in Hindi, English or Gujarati\n✅ Works in WhatsApp and other apps"
+    "hi": "✅ Today's Panchang now at the top of Home\n✅ Tap the card to open the full Sankalp page\n✅ Search and favourites now beside the book\n✅ New look for the More page\n✅ Website card with direct links\n✅ Website and rating buttons fixed",
+    "en": "✅ Today's Panchang now at the top of Home\n✅ Tap the card to open the full Sankalp page\n✅ Search and favourites now beside the book\n✅ New look for the More page\n✅ Website card with direct links\n✅ Website and rating buttons fixed",
+    "gu": "✅ Today's Panchang now at the top of Home\n✅ Tap the card to open the full Sankalp page\n✅ Search and favourites now beside the book\n✅ New look for the More page\n✅ Website card with direct links\n✅ Website and rating buttons fixed"
   }
 }
