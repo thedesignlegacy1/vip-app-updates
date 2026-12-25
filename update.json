@@ -1,10 +1,10 @@
 {
-  "versionCode": 171,
-  "versionName": "4.0.1 (171)",
-  "apkUrl": "https://raw.githubusercontent.com/thedesignlegacy1/vip-app-updates/main/VIP-Test-171.apk",
+  "versionCode": 172,
+  "versionName": "4.0.1 (172)",
+  "apkUrl": "https://raw.githubusercontent.com/thedesignlegacy1/vip-app-updates/main/VIP-Test-172.apk",
   "notes": {
-    "hi": "✅ New book order form, same as website\n✅ Pick books and copies in one form\n✅ Full order opens ready in WhatsApp\n✅ Combo price is applied by itself\n✅ State fills in from your pincode",
-    "en": "✅ New book order form, same as website\n✅ Pick books and copies in one form\n✅ Full order opens ready in WhatsApp\n✅ Combo price is applied by itself\n✅ State fills in from your pincode",
-    "gu": "✅ New book order form, same as website\n✅ Pick books and copies in one form\n✅ Full order opens ready in WhatsApp\n✅ Combo price is applied by itself\n✅ State fills in from your pincode"
+    "hi": "✅ Panchang PDF download fixed\n✅ New button to open the PDF at once\n✅ Download notice, tap it to open the PDF\n✅ Saved file is checked before the message\n✅ New book order form, same as website",
+    "en": "✅ Panchang PDF download fixed\n✅ New button to open the PDF at once\n✅ Download notice, tap it to open the PDF\n✅ Saved file is checked before the message\n✅ New book order form, same as website",
+    "gu": "✅ Panchang PDF download fixed\n✅ New button to open the PDF at once\n✅ Download notice, tap it to open the PDF\n✅ Saved file is checked before the message\n✅ New book order form, same as website"
   }
 }
