@@ -1,15 +1,16 @@
 #!/usr/bin/env bash
-# does the app stay up on this emulator setup? prints a short status, saves screenshots
-cd tool; mkdir -p results/$PERSONA; P=com.vipraputra.path.test
-adb wait-for-device; sleep 25; adb install -r -g app.apk | tail -1
-adb logcat -c
+cd tool; O=results/$PERSONA; mkdir -p $O; P=com.vipraputra.path.test
+( while true; do echo "$(date +%T) $(free -m | awk '/Mem/{print "used="$3" avail="$7}') emu=$(ps -C qemu-system-x86_64-headless,qemu-system-x86_64 -o rss=,pcpu= | tr '\n' ' ')" >> $O/host.txt; sleep 4; done ) & M=$!
+adb wait-for-device; sleep 20; adb install -r -g app.apk | tail -1
+timeout 230 adb logcat -v time > $O/logcat.txt & 
 A=$(adb shell cmd package resolve-activity --brief $P | tail -1 | tr -d '\r')
-adb shell am start -n "$A" $EXTRA | tail -1
-for i in 1 2 3 4 5; do sleep 18
-  timeout 15 adb exec-out screencap -p > results/$PERSONA/p$i.png
-  echo "PROBE $PERSONA t$i pid=$(timeout 10 adb shell pidof $P) front=$(timeout 10 adb shell dumpsys activity activities 2>/dev/null | grep -m1 -oE 'topResumedActivity.*' | cut -c1-110) png=$(stat -c %s results/$PERSONA/p$i.png)"
+adb shell am start -n "$A" | tail -1
+for i in 1 2 3 4 5 6; do sleep 14
+  timeout 15 adb exec-out screencap -p > $O/p$i.png
+  echo "PROBE $PERSONA t$i pid=$(timeout 10 adb shell pidof $P 2>&1) png=$(stat -c %s $O/p$i.png) $(tail -1 $O/host.txt)"
 done
-timeout 20 adb shell uiautomator dump /data/local/tmp/u.xml; timeout 10 adb exec-out cat /data/local/tmp/u.xml > results/$PERSONA/u.xml
-echo "PROBE $PERSONA nodes=$(grep -o 'clickable="true"' results/$PERSONA/u.xml | wc -l)"
-timeout 20 adb logcat -d -v time > results/$PERSONA/logcat.txt
-exit 0
+timeout 20 adb shell uiautomator dump /data/local/tmp/u.xml; timeout 10 adb exec-out cat /data/local/tmp/u.xml > $O/u.xml
+echo "PROBE $PERSONA nodes=$(grep -o 'clickable="true"' $O/u.xml | wc -l)"
+sudo dmesg | tail -15 > $O/dmesg.txt; grep -iE 'oom|killed|segfault|trap' $O/dmesg.txt | sed 's/^/PROBE dmesg /'
+find /tmp /home/runner/.android -iname '*crash*' -newer app.apk 2>/dev/null | head | sed 's/^/PROBE crashfile /'
+kill $M; exit 0
