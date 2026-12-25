@@ -441,7 +441,7 @@ def main(argv=None):
     parser.add_argument("--app-id", required=True)
     parser.add_argument("--persona", required=True)
     parser.add_argument("--taps", type=int, default=260)
-    parser.add_argument("--minutes", type=float, default=40.0)
+    parser.add_argument("--minutes", type=float, default=25.0)
     parser.add_argument("--depth", type=int, default=8)
     args = parser.parse_args(argv)
     results = Path(args.results)

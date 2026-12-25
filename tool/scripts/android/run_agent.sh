@@ -28,6 +28,7 @@ export APP_ID
 # named `x; id` would run `id` on the emulator, as root when `adb root` ran above.
 # scripts/device_state.py already refuses such a value; the same rule applies here.
 case "$APP_ID" in ""|*[!A-Za-z0-9._-]*) echo "::error::invalid app id from the APK or app_id: refusing to pass it to adb"; exit 1 ;; esac
+sleep 60   # Play services restart after the language change and take the app down
 adb install -r -g app.apk || adb install -r app.apk
 adb shell settings put system font_scale "${FONT_SCALE:-1.0}"
 [ "${THEME:-light}" = dark ] && adb shell cmd uimode night yes
@@ -149,6 +150,7 @@ map_agent() {
 case "${MAP:-none}" in
   robot|robot+agent|robot+haiku)
     PATH="$PWD/scripts/android/shim:$PATH" python3 scripts/android/crawl.py "results/$PERSONA" --app-id "$APP_ID" --persona "$PERSONA" || true
+    [ -d "results/$PERSONA/map-01" ] && [ "$(ls "results/$PERSONA"/map-01/*.png | wc -l)" -lt 3 ] && { sleep 20; PATH="$PWD/scripts/android/shim:$PATH" python3 scripts/android/crawl.py "results/$PERSONA" --app-id "$APP_ID" --persona "$PERSONA" || true; }
     BLOCKED=$(python3 -c 'import json,sys; print(len(json.load(open(sys.argv[1])).get("blocked", [])))' "results/$PERSONA/findings.json" 2>/dev/null || echo 0)
     if [ "$MAP" != robot ] && [ "$BLOCKED" -gt 0 ]; then
       source scripts/llm_env.sh || exit 1

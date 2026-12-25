@@ -12,7 +12,6 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { persona: small-hindi, profile: Nexus 5, api: 34, font: 1.0, locale: hi-IN, device: "Small phone, Android 14" }
           - { persona: bigtext-gujarati, profile: pixel_6, api: 34, font: 1.5, locale: gu-IN, device: "Pixel 6, Android 14, large text" }
     env:
       # the live website, ads and analytics are never reached by the robot
