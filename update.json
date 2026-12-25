@@ -1,10 +1,10 @@
 {
-  "versionCode": 172,
-  "versionName": "4.0.1 (172)",
-  "apkUrl": "https://raw.githubusercontent.com/thedesignlegacy1/vip-app-updates/main/VIP-Test-172.apk",
+  "versionCode": 173,
+  "versionName": "4.0.1 (173)",
+  "apkUrl": "https://raw.githubusercontent.com/thedesignlegacy1/vip-app-updates/main/VIP-Test-173.apk",
   "notes": {
-    "hi": "✅ Panchang PDF download fixed\n✅ New button to open the PDF at once\n✅ Download notice, tap it to open the PDF\n✅ Saved file is checked before the message\n✅ New book order form, same as website",
-    "en": "✅ Panchang PDF download fixed\n✅ New button to open the PDF at once\n✅ Download notice, tap it to open the PDF\n✅ Saved file is checked before the message\n✅ New book order form, same as website",
-    "gu": "✅ Panchang PDF download fixed\n✅ New button to open the PDF at once\n✅ Download notice, tap it to open the PDF\n✅ Saved file is checked before the message\n✅ New book order form, same as website"
+    "hi": "✅ PDF share now sends the Google Play link\n✅ New picture card with the PDF name\n✅ Card comes in Hindi, English or Gujarati\n✅ Works in WhatsApp and other apps",
+    "en": "✅ PDF share now sends the Google Play link\n✅ New picture card with the PDF name\n✅ Card comes in Hindi, English or Gujarati\n✅ Works in WhatsApp and other apps",
+    "gu": "✅ PDF share now sends the Google Play link\n✅ New picture card with the PDF name\n✅ Card comes in Hindi, English or Gujarati\n✅ Works in WhatsApp and other apps"
   }
 }
