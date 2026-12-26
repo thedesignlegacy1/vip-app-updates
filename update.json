@@ -1,10 +1,10 @@
 {
-  "versionCode": 182,
-  "versionName": "4.0.1 (182)",
-  "apkUrl": "https://raw.githubusercontent.com/thedesignlegacy1/vip-app-updates/main/VIP-Test-182.apk",
+  "versionCode": 183,
+  "versionName": "4.0.1 (183)",
+  "apkUrl": "https://raw.githubusercontent.com/thedesignlegacy1/vip-app-updates/main/VIP-Test-183.apk",
   "notes": {
-    "hi": "✅ My account page now in your plan's colour\n✅ New plan card: Gold, Silver or Bronze\n✅ Same colour ring on your photo there too\n✅ Icons and numbers match your plan\n✅ Days left is easy to read in dark mode",
-    "en": "✅ My account page now in your plan's colour\n✅ New plan card: Gold, Silver or Bronze\n✅ Same colour ring on your photo there too\n✅ Icons and numbers match your plan\n✅ Days left is easy to read in dark mode",
-    "gu": "✅ My account page now in your plan's colour\n✅ New plan card: Gold, Silver or Bronze\n✅ Same colour ring on your photo there too\n✅ Icons and numbers match your plan\n✅ Days left is easy to read in dark mode"
+    "hi": "✅ Page numbers now stay on the open page\n✅ Page strip no longer jumps while you read\n✅ Numbers match the printed book\n✅ Page search opens the right page\n✅ Update notice also shows on return",
+    "en": "✅ Page numbers now stay on the open page\n✅ Page strip no longer jumps while you read\n✅ Numbers match the printed book\n✅ Page search opens the right page\n✅ Update notice also shows on return",
+    "gu": "✅ Page numbers now stay on the open page\n✅ Page strip no longer jumps while you read\n✅ Numbers match the printed book\n✅ Page search opens the right page\n✅ Update notice also shows on return"
   }
 }
